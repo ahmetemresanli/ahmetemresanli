@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi 👋 My name is Ahmet Emre Şanlı
 
-<!--
-**ahmetemresanli/ahmetemresanli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at Kırıkkale University, with a focus on deep learning and computer vision, currently learning Java-based web development.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Computer Engineering student at Kırıkkale University
+- 🤖 Interested in deep learning & computer vision
+- 🌱 Currently learning Java web development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+## 🔗 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/ahmet-emre-şanlı-902007325)
